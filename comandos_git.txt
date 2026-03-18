@@ -1,0 +1,5 @@
+-ls
+-git add .
+Git pull
+git checkout -b desarrollo-1
+git push origin
